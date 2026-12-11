@@ -1,0 +1,7 @@
+.dotnet-sdk/
+**/bin/
+**/obj/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
